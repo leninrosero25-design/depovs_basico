@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Instalar dependencias
-        run: npm install
+        run: npm install --ignore-scripts --ignore-scripts --ignore-scripts
       - name: Ejecutar ESLint
         run: npm run lint
 
@@ -25,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Instalar dependencias
-        run: npm install
+        run: npm install --ignore-scripts --ignore-scripts --ignore-scripts
       - name: Ejecutar Tests
         run: npm test
       - name: Subir cobertura a Codecov
@@ -39,6 +39,6 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Instalar dependencias
-        run: npm install
+        run: npm install --ignore-scripts --ignore-scripts
       - name: Compilar Typescript
         run: npm run build
