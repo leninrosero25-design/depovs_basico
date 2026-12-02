@@ -2,10 +2,10 @@
 
 API en TypeScript para la gestión de una Biblioteca Digital.
 
-[[CI Pipeline](https://github.com/leninrosero25-design/depovs_basico/actions/workflows/ci.yml/badge.svg)](https://github.com/leninrosero25-design/depovs_basico/actions/workflows/ci.yml)
-[[codecov](https://codecov.io/gh/leninrosero25-design/depovs_basico/graph/badge.svg)](https://codecov.io/gh/leninrosero25-design/depovs_basico)
-[[Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[[TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+![[CI Pipeline](https://github.com/leninrosero25-design/depovs_basico/actions/workflows/ci.yml/badge.svg)](https://github.com/leninrosero25-design/depovs_basico/actions/workflows/ci.yml)
+![[codecov](https://codecov.io/gh/leninrosero25-design/depovs_basico/graph/badge.svg)](https://codecov.io/gh/leninrosero25-design/depovs_basico)
+![[Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+![[TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 ## 🚀 Flujo de Calidad (CI/CD)
 
